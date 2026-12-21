@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Sakshi 👋
+B.Tech Computer Engineering student from Sangli, Maharashtra.
+I enjoy building Android apps and designing screens in Figma.
 
-<!--
-**Sakshi04-2006/Sakshi04-2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+Java · C · C++ · Python · Android Studio · Figma
 
-Here are some ideas to get you started:
+## Projects
+- [Portfolio](https://github.com/Sakshi04-2006/Portfolio): my personal portfolio
+- [CodSoft](https://github.com/Sakshi04-2006/CODSOFT): AI internship work in Python
+- [Lab Sync](https://github.com/sharvilpatil30-alt/lab_sync-B4-): batch project on campus lab allocation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+[LinkedIn](https://linkedin.com/in/sakshi-salunkhe0403) · sakshivs0403@gmail.com
